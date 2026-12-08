@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# PyInstaller output (the EXE is uploaded to TUWEL, not committed)
+build/
+dist/
+*.spec
+
+# Raw downloads (large; keep only the cleaned/merged CSV in data/)
+data/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

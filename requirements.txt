@@ -1,0 +1,4 @@
+dash>=4.0
+plotly>=7.0
+pandas>=2.2
+pyinstaller>=6.10

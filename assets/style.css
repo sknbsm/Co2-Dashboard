@@ -1,0 +1,35 @@
+/* Loaded automatically by Dash (everything in assets/ is served and bundled into the EXE). */
+html, body { margin: 0; background: #f9f9f9; color: #191919;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+
+/* One screen: header + controls + a 2x2 grid that fills the rest of the window */
+.page { height: 100vh; display: flex; flex-direction: column; gap: 8px;
+  padding: 10px 14px; box-sizing: border-box; }
+
+.header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.header h1 { font-size: 20px; margin: 0; font-weight: 600; }
+.subtitle { margin: 2px 0 0; font-size: 12px; color: #666; }
+
+.tiles { display: flex; gap: 8px; }
+.tile { background: #fff; border: 1px solid #e6e6e6; border-radius: 8px;
+  padding: 6px 10px; width: 170px; }
+.tile-big { font-size: 17px; font-weight: 600; }
+.tile-small { font-size: 11px; color: #666; line-height: 1.25; }
+
+.controls { display: flex; align-items: center; gap: 18px; background: #fff;
+  border: 1px solid #e6e6e6; border-radius: 8px; padding: 6px 12px; }
+.control { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.control label { font-size: 12px; color: #666; white-space: nowrap; }
+.control.year { flex: 1; min-width: 300px; }
+.control.year > div { flex: 1; }
+.control .Select, .control .dash-dropdown { width: 260px; }
+.continents input { margin: 0 3px 0 8px; }
+.continents label { font-size: 12px; color: #191919; white-space: nowrap; }
+.selection { margin-left: auto; white-space: nowrap; }
+.selection button { border: 1px solid #ccc; background: #fff; border-radius: 6px;
+  padding: 2px 10px; cursor: pointer; }
+
+.grid { flex: 1; min-height: 0; display: grid; gap: 8px;
+  grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.card { background: #fff; border: 1px solid #e6e6e6; border-radius: 8px;
+  min-height: 0; overflow: hidden; }
